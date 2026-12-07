@@ -450,6 +450,7 @@ def render_comparison(
             st.code(upgraded_prompt, language="markdown", wrap_lines=True)
         with st.container(border=True):
             st.markdown(comparison.after_output)
+            
 
 
 # ---------------------------------------------------------------------------
